@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-brand-navy bg-white antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-brand-orange text-white font-display font-semibold tracking-wide shadow-glow hover:bg-brand-orange-light transition-all duration-300 hover:scale-105;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border-2 border-white/80 text-white font-display font-semibold tracking-wide hover:bg-white hover:text-brand-navy transition-all duration-300;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border-2 border-brand-navy/20 text-brand-navy font-display font-semibold tracking-wide hover:border-brand-orange hover:text-brand-orange transition-all duration-300;
+  }
+  .container-px {
+    @apply px-6 md:px-10 lg:px-16 max-w-7xl mx-auto;
+  }
+  .section-pad {
+    @apply py-20 md:py-28;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-brand-orange font-display font-semibold uppercase tracking-[0.18em] text-xs;
+  }
+  .heading-xl {
+    @apply font-display font-extrabold text-4xl md:text-6xl lg:text-7xl leading-[1.05];
+  }
+  .heading-lg {
+    @apply font-display font-bold text-3xl md:text-5xl leading-tight;
+  }
+  .heading-md {
+    @apply font-display font-bold text-2xl md:text-3xl leading-tight;
+  }
+  .font-serif-display {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
