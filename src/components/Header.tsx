@@ -22,7 +22,6 @@ export default function Header() {
 
   const isHome = location.pathname === '/'
   const transparent = isHome && !scrolled && !open
-  const onDark = !transparent
 
   return (
     <header
