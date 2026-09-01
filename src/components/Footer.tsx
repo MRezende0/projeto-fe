@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
-import { Camera as Instagram, MapPin, Mail, Phone, Heart } from 'lucide-react'
+import { MapPin, Mail, Phone, Heart } from 'lucide-react'
 import Logo from './Logo'
+import InstagramIcon from './InstagramIcon'
 import { site, nav } from '../data/site'
 
 export default function Footer() {
@@ -46,7 +47,7 @@ export default function Footer() {
           </h4>
           <div className="flex gap-3">
             <a href={site.socials.instagram} target="_blank" rel="noreferrer" className="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center hover:bg-brand-orange hover:border-brand-orange transition">
-              <Instagram size={18} />
+              <InstagramIcon size={18} />
             </a>
             <a href={site.socials.linktree} target="_blank" rel="noreferrer" className="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center hover:bg-brand-orange hover:border-brand-orange transition">
               <Heart size={18} />
@@ -59,7 +60,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-px py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-white/60">
           <p>© {new Date().getFullYear()} {site.name}. Todos os direitos reservados.</p>
-          <p className="italic">"{site.verse.text}" — {site.verse.ref}</p>
+          <p className="italic">"{site.verse.text}" · {site.verse.ref}</p>
         </div>
       </div>
     </footer>

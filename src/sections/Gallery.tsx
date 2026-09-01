@@ -19,7 +19,7 @@ export default function Gallery() {
             </div>
             <div className="flex flex-col items-start md:items-end gap-4">
               <p className="text-brand-navy/70 max-w-md">
-                Treinos, sorrisos, conquistas e encontros — pedaços do dia a dia que mostram
+                Treinos, sorrisos, conquistas e encontros: pedaços do dia a dia que mostram
                 o que acontece quando esporte e fé caminham juntos.
               </p>
               <Link

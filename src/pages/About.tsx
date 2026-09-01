@@ -8,7 +8,7 @@ export default function About() {
       <PageHero
         eyebrow="Quem somos"
         title={<>Uma missão de <span className="text-brand-orange">amor</span> e propósito.</>}
-        subtitle="O Instituto Projeto Fé nasceu para transformar vidas através do esporte, educação, fé e cuidado às famílias em Marília/SP."
+        subtitle="O Instituto Projeto Fé nasceu para alcançar vidas e transformar famílias através do esporte, da educação, da fé e do cuidado em Marília/SP."
         image="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1920&q=80"
       />
 
@@ -19,8 +19,12 @@ export default function About() {
             <h2 className="heading-lg mt-5">Da fé que move ao trabalho que <span className="text-brand-orange">transforma</span>.</h2>
             <div className="mt-6 space-y-4 text-brand-navy/75 text-lg leading-relaxed">
               <p>
+                Projetos sociais cristãos nascem primeiro no coração de Deus. Ele busca pessoas com o
+                coração pronto para trabalhar pelo Reino, para alcançar vidas e transformar famílias.
+              </p>
+              <p>
                 O projeto começou pequeno, com um grupo de voluntários comprometidos em oferecer treinos
-                e oração para crianças do bairro. Hoje, é um instituto consolidado que atua em múltiplas
+                e oração para crianças do bairro. Hoje, é um instituto consolidado que atua em cinco
                 frentes e impacta centenas de vidas.
               </p>
               <p>
@@ -28,7 +32,7 @@ export default function About() {
                 coragem que enxergamos em cada criança que confia na gente.
               </p>
               <blockquote className="border-l-4 border-brand-orange pl-5 italic font-display text-xl text-brand-navy">
-                "{site.verse.text}" — {site.verse.ref}
+                "{site.verse.text}" · {site.verse.ref}
               </blockquote>
             </div>
           </Reveal>
@@ -52,7 +56,7 @@ export default function About() {
               <h2 className="heading-lg mt-5">O que nos move todos os dias.</h2>
             </div>
           </Reveal>
-          <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {pillars.map((p, i) => (
               <Reveal key={p.title} delay={i * 0.1}>
                 <div className="bg-white rounded-3xl p-8 shadow-card h-full">

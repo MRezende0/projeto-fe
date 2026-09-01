@@ -3,24 +3,34 @@ import Reveal from '../components/Reveal'
 
 const projects = [
   {
+    tag: 'Esporte',
     title: 'Esporte que forma',
-    text: 'Treinos semanais de futebol e atividades esportivas para crianças e adolescentes — disciplina, trabalho em equipe e protagonismo.',
+    text: 'Treinos semanais de futebol e atividades esportivas para crianças e adolescentes: disciplina, trabalho em equipe e protagonismo.',
     image: 'https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=1200&q=80',
   },
   {
+    tag: 'Educação',
     title: 'Reforço & educação',
-    text: 'Apoio escolar, oficinas de leitura e atividades culturais para potencializar o aprendizado e expandir horizontes.',
+    text: 'Apoio escolar e oficinas para potencializar o aprendizado e expandir horizontes.',
     image: 'https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=1200&q=80',
   },
   {
+    tag: 'Social',
     title: 'Família que acolhe',
     text: 'Visitas, escuta ativa, ações sociais e acolhimento para fortalecer cada núcleo familiar atendido pelo instituto.',
     image: 'https://images.unsplash.com/photo-1542652694-40abf526446e?auto=format&fit=crop&w=1200&q=80',
   },
   {
-    title: 'Encontros de fé',
-    text: 'Momentos de oração, devocionais e celebrações que cultivam identidade cristã e propósito em cada vida.',
-    image: 'https://images.unsplash.com/photo-1490127252417-7c393f993ee4?auto=format&fit=crop&w=1200&q=80',
+    tag: 'Cultural',
+    title: 'Cultura que expressa',
+    text: 'Oficinas de arte e expressão que revelam talentos, fortalecem a identidade e ampliam horizontes.',
+    image: 'https://images.unsplash.com/photo-1499892477393-f675706cbe6e?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    tag: 'Empreendedorismo',
+    title: 'Empreendedorismo que impulsiona',
+    text: 'Capacitação prática que desperta autonomia e abre novas possibilidades de futuro para jovens e famílias.',
+    image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80',
   },
 ]
 
@@ -44,7 +54,7 @@ export default function Projects() {
                   <img src={p.image} alt={p.title} className="relative rounded-3xl w-full h-[420px] object-cover shadow-card" />
                 </div>
                 <div>
-                  <span className="eyebrow"><span className="w-8 h-[2px] bg-brand-orange" />0{i + 1} · Frente</span>
+                  <span className="eyebrow"><span className="w-8 h-[2px] bg-brand-orange" />{p.tag}</span>
                   <h2 className="heading-lg mt-5">{p.title}</h2>
                   <p className="mt-5 text-lg text-brand-navy/75 leading-relaxed">{p.text}</p>
                 </div>

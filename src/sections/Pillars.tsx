@@ -12,7 +12,7 @@ export default function Pillars() {
               O que fazemos
             </span>
             <h2 className="heading-lg mt-5 text-brand-navy text-balance">
-              Quatro frentes,{' '}
+              Cinco frentes,{' '}
               <span className="font-serif-display italic font-medium text-brand-orange">
                 um propósito
               </span>
@@ -25,7 +25,7 @@ export default function Pillars() {
           </div>
         </Reveal>
 
-        <div className="mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {pillars.map((p, i) => (
             <Reveal key={p.title} delay={i * 0.1}>
               <div className="group relative h-[420px] rounded-3xl overflow-hidden shadow-card hover:shadow-glow hover:-translate-y-2 transition-all duration-500">

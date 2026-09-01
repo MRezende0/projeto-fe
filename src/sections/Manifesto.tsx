@@ -24,14 +24,14 @@ export default function Manifesto() {
         <Reveal delay={0.2}>
           <div className="mt-12 grid md:grid-cols-2 gap-12 items-start">
             <p className="text-lg text-white/80 leading-relaxed">
-              Nascemos da convicção de que a fé move montanhas — e também transforma bairros, famílias e gerações.
+              Nascemos da convicção de que a fé move montanhas, e também transforma bairros, famílias e gerações.
               Nosso compromisso é estar presente onde mais se precisa, oferecendo esporte, educação e cuidado integral.
             </p>
             <blockquote className="border-l-4 border-brand-orange pl-6">
               <p className="font-display italic text-xl md:text-2xl leading-snug">
                 "{site.verse.text}"
               </p>
-              <footer className="mt-4 text-brand-orange font-semibold tracking-wider">— {site.verse.ref}</footer>
+              <footer className="mt-4 text-brand-orange font-semibold tracking-wider">· {site.verse.ref}</footer>
             </blockquote>
           </div>
         </Reveal>

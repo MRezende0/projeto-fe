@@ -11,11 +11,18 @@ export default function Partners() {
           </p>
         </Reveal>
         <Reveal delay={0.1}>
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-16 gap-y-8">
             {partners.map((p) => (
-              <div key={p} className="font-display font-bold text-lg md:text-xl text-brand-navy/40 hover:text-brand-orange transition cursor-default">
-                {p}
-              </div>
+              <a
+                key={p.name}
+                href={p.url}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={p.name}
+                className="grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition"
+              >
+                <img src={p.logo} alt={p.name} className="h-20 md:h-28 w-auto object-contain" />
+              </a>
             ))}
           </div>
         </Reveal>

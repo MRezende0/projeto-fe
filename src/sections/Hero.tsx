@@ -113,9 +113,9 @@ export default function Hero() {
             </h1>
 
             <p className="mt-6 text-lg md:text-xl text-white/70 max-w-xl leading-relaxed">
-              Unimos fé, trabalho social, educação e esportes para transformar
-              crianças em vulnerabilidade em protagonistas de suas próprias
-              histórias.
+              Quando uma criança encontra oportunidades, uma família ganha
+              esperança e toda a cidade é transformada. Estamos ampliando
+              espaços, mas acima de tudo, ampliando possibilidades.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">

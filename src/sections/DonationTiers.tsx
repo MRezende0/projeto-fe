@@ -37,18 +37,27 @@ export default function DonationTiers() {
                     : 'bg-[#FAF7F4] text-brand-navy hover:shadow-card'
                 }`}
               >
-
-                <div className="flex items-baseline gap-1">
-                  <span className="text-sm font-display font-semibold opacity-70">
-                    R$
-                  </span>
-                  <span className="font-display font-black text-6xl leading-none text-brand-orange">
-                    {t.value}
-                  </span>
-                  <span className="text-sm opacity-70">/mês</span>
+                <div
+                  className={`w-12 h-12 rounded-2xl flex items-center justify-center ${
+                    t.highlight ? 'bg-white/10 text-brand-orange-light' : 'bg-orange-gradient text-white'
+                  }`}
+                >
+                  <Heart size={20} fill="currentColor" />
                 </div>
 
-                <h3 className="mt-6 font-display font-bold text-2xl">
+                <div className="mt-6 flex items-baseline gap-1.5">
+                  <span className={`text-base font-display font-semibold ${t.highlight ? 'text-white/60' : 'text-brand-navy/50'}`}>
+                    R$
+                  </span>
+                  <span className="font-display font-black text-5xl leading-none text-brand-orange">
+                    {t.value}
+                  </span>
+                  <span className={`text-sm font-display font-medium ${t.highlight ? 'text-white/60' : 'text-brand-navy/50'}`}>
+                    /mês
+                  </span>
+                </div>
+
+                <h3 className="mt-5 font-display font-bold text-2xl">
                   {t.title}
                 </h3>
                 <p
@@ -67,7 +76,7 @@ export default function DonationTiers() {
                       : 'text-brand-orange hover:gap-3'
                   } transition-all`}
                 >
-                  <Heart size={16} fill="currentColor" /> Doar R$ {t.value}
+                  Quero doar
                   <ArrowRight size={16} />
                 </Link>
               </div>

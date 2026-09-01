@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import { Camera as Instagram, Mail, MapPin, Phone, Send } from 'lucide-react'
+import { Mail, MapPin, Phone, Send } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
+import InstagramIcon from '../components/InstagramIcon'
 import { site } from '../data/site'
 
 export default function Contact() {
@@ -46,7 +47,7 @@ export default function Contact() {
                 <div><div className="font-display font-semibold">Telefone</div><p className="text-brand-navy/70">{site.contact.phone}</p></div>
               </li>
               <li className="flex gap-4 items-start">
-                <span className="w-11 h-11 rounded-xl bg-orange-gradient text-white flex items-center justify-center"><Instagram size={20} /></span>
+                <span className="w-11 h-11 rounded-xl bg-orange-gradient text-white flex items-center justify-center"><InstagramIcon size={20} /></span>
                 <div><div className="font-display font-semibold">Instagram</div><a href={site.socials.instagram} target="_blank" rel="noreferrer" className="text-brand-orange hover:underline">@projetofe.marilia</a></div>
               </li>
             </ul>

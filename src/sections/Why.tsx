@@ -21,7 +21,7 @@ export default function Why() {
               .
             </h2>
             <p className="mt-6 text-lg text-brand-navy/75 leading-relaxed">
-              Sem esporte, sem reforço, sem referência — muitas chegam à
+              Sem esporte, sem reforço, sem referência, muitas chegam à
               adolescência sem sonhos. Uma bola e uma quadra emprestada se
               tornaram uma comunidade que abraça famílias inteiras.
             </p>

@@ -1,4 +1,4 @@
-import { Heart, Trophy, GraduationCap, Users, Camera, MapPin, Mail, Phone } from 'lucide-react'
+import { Trophy, GraduationCap, Users, Palette, Briefcase, Camera, MapPin, Mail, Phone } from 'lucide-react'
 
 export const site = {
   name: 'Instituto Projeto Fé',
@@ -14,9 +14,14 @@ export const site = {
     linktree: 'https://linktr.ee/ProjetoFe.Marilia',
   },
   contact: {
-    email: 'contato@projetofe.org.br',
-    phone: '+55 (14) 9 0000-0000',
+    email: 'institutoprojetofe@gmail.com',
+    phone: '(14) 99672-1100',
     address: 'Marília · São Paulo · Brasil',
+  },
+  pix: {
+    key: 'CNPJ 64.383.750/0001-72',
+    raw: '64383750000172',
+    qrCode: '/doacao/pix-qrcode.png',
   },
 }
 
@@ -32,32 +37,21 @@ export const stats = [
   { value: '+200', label: 'Crianças atendidas' },
   { value: '+50', label: 'Famílias apoiadas' },
   { value: '+30', label: 'Voluntários ativos' },
-  { value: '4', label: 'Frentes de atuação' },
+  { value: '5', label: 'Frentes de atuação' },
 ]
 
 export const heroImage =
   'https://images.unsplash.com/photo-1602080858428-57174f9431cf?auto=format&fit=crop&w=1400&q=80'
 
 export const heroBadges = [
-  { icon: Heart, label: 'Fé' },
-  { icon: Users, label: 'Social' },
   { icon: Trophy, label: 'Esporte' },
   { icon: GraduationCap, label: 'Educação' },
+  { icon: Users, label: 'Social' },
+  { icon: Palette, label: 'Cultural' },
+  { icon: Briefcase, label: 'Empreendedorismo' },
 ]
 
 export const pillars = [
-  {
-    icon: Heart,
-    title: 'Fé',
-    text: 'Esperança e propósito pelo Evangelho, formando caráter e identidade em Cristo.',
-    image: 'https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=900&q=80',
-  },
-  {
-    icon: Users,
-    title: 'Social',
-    text: 'Apoio e escuta que fortalecem cada família.',
-    image: 'https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=80',
-  },
   {
     icon: Trophy,
     title: 'Esporte',
@@ -69,6 +63,24 @@ export const pillars = [
     title: 'Educação',
     text: 'Reforço escolar e oficinas que abrem novos horizontes.',
     image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    icon: Users,
+    title: 'Social',
+    text: 'Apoio e escuta que fortalecem cada família.',
+    image: 'https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    icon: Palette,
+    title: 'Cultural',
+    text: 'Oficinas de arte e expressão que revelam talentos e ampliam horizontes.',
+    image: 'https://images.unsplash.com/photo-1499892477393-f675706cbe6e?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    icon: Briefcase,
+    title: 'Empreendedorismo',
+    text: 'Capacitação prática que desperta autonomia e novas possibilidades de futuro.',
+    image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80',
   },
 ]
 
@@ -97,20 +109,20 @@ export const whyCollage = [
 
 export const donationTiers = [
   {
-    value: 30,
-    title: 'Lanche e cuidado',
-    text: 'Garante lanche reforçado por uma semana para uma criança em treino.',
+    value: 36,
+    title: 'Um dia transformado',
+    text: 'Garante um dia completo de uma criança no projeto: treino, lanche e acompanhamento.',
   },
   {
-    value: 60,
-    title: 'Uniforme completo',
-    text: 'Ajuda a vestir um pequeno atleta com uniforme, chuteira e camisa do projeto.',
+    value: 720,
+    title: 'Um mês inteiro',
+    text: 'Mantém uma criança no projeto por um mês completo, com treinos, educação e cuidado.',
     highlight: true,
   },
   {
-    value: 100,
-    title: 'Padrinho mensal',
-    text: 'Mantém treinos, materiais escolares e visitas familiares de uma criança por um mês.',
+    value: 500,
+    title: 'Amigo do Fé',
+    text: 'Sua empresa apoia o instituto todo mês como parceira do programa Amigo do Fé.',
   },
 ]
 
@@ -211,7 +223,7 @@ export const stories = [
     quote: 'Aqui aprendi que sou amada.',
     story: [
       'Mariana chegou ao Projeto Fé aos 9 anos, trazida pela avó depois que os pais precisaram trabalhar em outra cidade. Era tímida, mal olhava nos olhos. Ficava sentada na beirada do campo, observando as outras crianças correrem.',
-      'Foram três semanas até ela pedir para entrar no treino. O técnico Eduardo esperou — sem pressão, sem pressa. Quando ela finalmente calçou as chuteiras pela primeira vez, todo o grupo aplaudiu.',
+      'Foram três semanas até ela pedir para entrar no treino. O técnico Eduardo esperou, sem pressão, sem pressa. Quando ela finalmente calçou as chuteiras pela primeira vez, todo o grupo aplaudiu.',
       'Hoje, Mariana é meia-atacante titular e capitã do time feminino sub-13. Mas o que ela mais destaca não é o futebol. "Aqui aprendi que sou amada", ela diz, simplesmente, com a leveza de quem já não precisa provar nada.',
       'A avó Dona Rosa chora toda vez que conta. "Ela voltou pra casa diferente. Com voz, com sonhos. Me diz que quer ser professora de educação física pra ensinar outras crianças como o projeto ensinou ela."',
     ],
@@ -224,7 +236,7 @@ export const stories = [
     photo: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=80',
     quote: 'Eu não sabia que aprender podia ser assim.',
     story: [
-      'Gabriel reprovava de ano em ano. Não era falta de inteligência — era falta de tempo, de espaço, de alguém que acreditasse que ele conseguia. Em casa, quatro irmãos dividiam um quarto e a televisão ligada nunca parava.',
+      'Gabriel reprovava de ano em ano. Não era falta de inteligência: era falta de tempo, de espaço, de alguém que acreditasse que ele conseguia. Em casa, quatro irmãos dividiam um quarto e a televisão ligada nunca parava.',
       'Quando entrou no reforço escolar do Projeto Fé, o professor Renato percebeu logo: Gabriel entendia rápido, só precisava de silêncio e atenção.',
       '"Eu não sabia que aprender podia ser assim", Gabriel disse no primeiro mês. Hoje ele é o que mais ajuda os colegas nas tarefas de matemática.',
       'No último boletim, tirou 8,5 em português e foi aprovado com folga. A mãe dele guardou a nota no porta-retrato.',
@@ -283,12 +295,21 @@ export const ways = [
 ]
 
 export const partners = [
-  'Igreja Local',
-  'Prefeitura de Marília',
-  'Empresas Parceiras',
-  'Voluntários',
-  'Famílias',
-  'Você',
+  {
+    name: 'Fundo Social de Marília',
+    logo: '/parceiros/fundo-social-marilia.png',
+    url: 'https://www.instagram.com/fundosocialmarilia/',
+  },
+  {
+    name: 'Tauste',
+    logo: '/parceiros/tauste.png',
+    url: 'https://tauste.com.br/',
+  },
+  {
+    name: 'Igreja Metodista Livre de Marília',
+    logo: '/parceiros/imel-marilia.png',
+    url: 'https://www.instagram.com/imelmarilia/',
+  },
 ]
 
 export const icons = { Instagram: Camera, MapPin, Mail, Phone }
