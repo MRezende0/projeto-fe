@@ -1,8 +1,15 @@
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import { pillars, site } from '../data/site'
+import usePageMeta from '../hooks/usePageMeta'
 
 export default function About() {
+  usePageMeta({
+    title: 'Quem somos',
+    description:
+      'Como nasceu o Instituto Projeto Fé, quem faz parte e as cinco frentes que sustentam o trabalho com crianças e famílias em Marília/SP.',
+  })
+
   return (
     <>
       <PageHero

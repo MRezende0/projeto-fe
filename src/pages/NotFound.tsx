@@ -1,6 +1,13 @@
 import { Link } from 'react-router-dom'
+import usePageMeta from '../hooks/usePageMeta'
 
 export default function NotFound() {
+  usePageMeta({
+    title: 'Página não encontrada',
+    description:
+      'A página que você procurou não existe. Volte ao início do site do Instituto Projeto Fé.',
+  })
+
   return (
     <section className="min-h-screen flex items-center justify-center bg-navy-gradient text-white px-6">
       <div className="text-center max-w-md">

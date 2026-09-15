@@ -4,8 +4,15 @@ import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import InstagramIcon from '../components/InstagramIcon'
 import { site } from '../data/site'
+import usePageMeta from '../hooks/usePageMeta'
 
 export default function Contact() {
+  usePageMeta({
+    title: 'Contato',
+    description:
+      'Fale com o Instituto Projeto Fé por e-mail, telefone ou Instagram, ou venha conhecer o trabalho em Marília/SP.',
+  })
+
   const [sent, setSent] = useState(false)
 
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {

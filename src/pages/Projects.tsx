@@ -1,5 +1,6 @@
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
+import usePageMeta from '../hooks/usePageMeta'
 
 const projects = [
   {
@@ -35,6 +36,12 @@ const projects = [
 ]
 
 export default function Projects() {
+  usePageMeta({
+    title: 'Projetos',
+    description:
+      'Esporte, reforço escolar, apoio social, cultura e empreendedorismo: as frentes do Instituto Projeto Fé em Marília/SP.',
+  })
+
   return (
     <>
       <PageHero

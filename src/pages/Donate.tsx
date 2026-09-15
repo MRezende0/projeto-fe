@@ -3,6 +3,7 @@ import Reveal from '../components/Reveal'
 import { Copy, Heart, ShieldCheck, Sparkles } from 'lucide-react'
 import { useState } from 'react'
 import { site } from '../data/site'
+import usePageMeta from '../hooks/usePageMeta'
 
 const pessoaFisica = [
   { value: 'R$ 36', period: '/dia', label: 'Custo de um dia de uma criança no projeto' },
@@ -22,6 +23,12 @@ const benefits = [
 ]
 
 export default function Donate() {
+  usePageMeta({
+    title: 'Doe',
+    description:
+      'Doe por Pix ou torne sua empresa Amiga do Fé. R$ 36 cobrem um dia de uma criança no Instituto Projeto Fé, em Marília/SP.',
+  })
+
   const [copied, setCopied] = useState(false)
 
   const copy = async () => {

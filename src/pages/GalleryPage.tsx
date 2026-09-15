@@ -3,8 +3,15 @@ import { X } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import { galleryFull } from '../data/site'
+import usePageMeta from '../hooks/usePageMeta'
 
 export default function GalleryPage() {
+  usePageMeta({
+    title: 'Galeria',
+    description:
+      'Fotos do dia a dia do Instituto Projeto Fé: treinos, aulas, ações sociais e as crianças atendidas em Marília/SP.',
+  })
+
   const [lightbox, setLightbox] = useState<string | null>(null)
 
   return (

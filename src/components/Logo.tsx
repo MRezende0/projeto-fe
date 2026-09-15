@@ -7,7 +7,7 @@ type Props = {
 
 export default function Logo({ variant = 'dark', compact = false, showTagline = false, className = '' }: Props) {
   const isLight = variant === 'light'
-  const src = '/lion_logo_orange.svg'
+  const src = '/lion-mark.svg'
 
   if (compact) {
     return <img src={src} alt="Instituto Projeto Fé" className={`h-11 w-auto ${className}`} />

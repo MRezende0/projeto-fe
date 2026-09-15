@@ -1,11 +1,20 @@
 import { Link, useParams, Navigate } from 'react-router-dom'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import Reveal from '../components/Reveal'
+import usePageMeta from '../hooks/usePageMeta'
 import { stories } from '../data/site'
 
 export default function StoryDetail() {
   const { slug } = useParams<{ slug: string }>()
   const story = stories.find((s) => s.slug === slug)
+
+  // O hook roda antes do desvio porque hook não pode ficar atrás de return.
+  usePageMeta({
+    title: story ? `A história de ${story.name}` : 'Histórias',
+    description: story
+      ? `${story.name}, ${story.age} anos: "${story.quote}" Uma das histórias de quem o Instituto Projeto Fé atende em Marília/SP.`
+      : 'Histórias reais de crianças transformadas pelo Instituto Projeto Fé, em Marília/SP.',
+  })
 
   if (!story) return <Navigate to="/historias" replace />
 

@@ -3,11 +3,18 @@ import { ArrowRight } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import { stories } from '../data/site'
+import usePageMeta from '../hooks/usePageMeta'
 
 const heroImage =
   'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1400&q=80'
 
 export default function StoriesPage() {
+  usePageMeta({
+    title: 'Histórias',
+    description:
+      'Mariana, Gabriel, Ana Júlia e Pedro: histórias reais de crianças transformadas pelo Instituto Projeto Fé, em Marília/SP.',
+  })
+
   return (
     <>
       <PageHero
